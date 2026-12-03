@@ -2,7 +2,7 @@
 
 Fork do [NanoClaw](https://github.com/qwibitai/nanoclaw) (MIT) preparado para um agente financeiro pessoal,
 o **Serverino**, que conversa pelo **Telegram** e trabalha sobre um livro contábil em
-[Beancount](https://beancount.github.io/) criado a partir do template **finance-as-code**.
+[Beancount](https://beancount.github.io/) criado a partir do template [**finance-as-code**](https://github.com/devpro-br/finance-as-code).
 
 ## O que este fork muda
 Seguindo o modelo do NanoClaw, toda mudança é uma skill. O núcleo continua igual ao original:
@@ -43,6 +43,12 @@ incluindo o teste do template `financas`.
 - Livro e extratos ficam na sua máquina; o agente vê só a pasta montada.
 - As mensagens passam pelo Telegram e pela API do modelo usado pelo NanoClaw. Avalie isso antes de enviar extratos pelo chat.
 - Tokens ficam no `.env` (fora do Git).
+
+## Quem fez
+Feito pelo [Canal DevPro](https://www.youtube.com/canaldevpro), sobre finanças para devs que recebem em dólar: imposto, investimento e organização automática.
+Acompanhe também no Instagram [@renzoprobr](https://www.instagram.com/renzoprobr/).
+
+Quer ajuda para montar o seu? Comente num vídeo do canal ou mande uma mensagem no Instagram.
 
 ## Licença
 MIT, como o NanoClaw original. Créditos do núcleo: [qwibitai/nanoclaw](https://github.com/qwibitai/nanoclaw).
