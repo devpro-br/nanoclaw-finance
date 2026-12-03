@@ -1,7 +1,7 @@
 # NanoClaw para finanças pessoais
 
 Fork do [NanoClaw](https://github.com/qwibitai/nanoclaw) (MIT) preparado para um agente financeiro pessoal,
-o **Severino**, que conversa pelo **Telegram** e trabalha sobre um livro contábil em
+o **Serverino**, que conversa pelo **Telegram** e trabalha sobre um livro contábil em
 [Beancount](https://beancount.github.io/) criado a partir do template **finance-as-code**.
 
 ## O que este fork muda
@@ -10,7 +10,7 @@ Seguindo o modelo do NanoClaw, toda mudança é uma skill. O núcleo continua ig
 | Skill | O que faz | Estado neste fork |
 |---|---|---|
 | `/add-telegram` (oficial) | Canal do Telegram, com suporte a mais de um bot | aplicada |
-| `/add-finance` (deste fork) | Cria o agente Severino a partir do template `financas`, com Beancount 3 no container e o livro montado | pronta para aplicar com os seus dados |
+| `/add-finance` (deste fork) | Cria o agente Serverino a partir do template `financas`, com Beancount 3 no container e o livro montado | pronta para aplicar com os seus dados |
 
 ## Por que só Telegram
 - A API de bots do Telegram é **gratuita**. No WhatsApp, o caminho oficial é a API paga da Meta.

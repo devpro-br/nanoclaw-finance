@@ -6,6 +6,6 @@
   "license": "MIT",
   "keywords": ["finance", "beancount", "telegram"],
   "extensions": {
-    "ai.nanoco.nanoclaw": { "agentName": "Severino" }
+    "ai.nanoco.nanoclaw": { "agentName": "Serverino" }
   }
 }

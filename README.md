@@ -1,4 +1,4 @@
-> **Fork de finanças:** este fork do NanoClaw vem com Telegram e o agente financeiro Severino. Veja [FINANCAS.md](FINANCAS.md).
+> **Fork de finanças:** este fork do NanoClaw vem com Telegram e o agente financeiro Serverino. Veja [FINANCAS.md](FINANCAS.md).
 
 <p align="center">
   <img src="assets/nanoclaw-logo.png" alt="NanoClaw" width="400">

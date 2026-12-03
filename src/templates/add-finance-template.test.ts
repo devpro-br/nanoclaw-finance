@@ -15,7 +15,7 @@ describe('add-finance template', () => {
   it('parses with the core template parser without skipped components', () => {
     const tpl = parseTemplate(TEMPLATE_DIR);
     expect(tpl.name).toBe('financas');
-    expect(tpl.agentName).toBe('Severino');
+    expect(tpl.agentName).toBe('Serverino');
     expect(tpl.instructions).toContain('/workspace/extra/financas');
     expect(tpl.skills.map((s) => s.name)).toContain('financas');
     expect(tpl.report).toEqual([]);

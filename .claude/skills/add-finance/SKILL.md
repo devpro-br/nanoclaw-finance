@@ -1,9 +1,9 @@
 ---
 name: add-finance
-description: Add the Severino finance agent (Beancount ledger from the finance-as-code template) as a NanoClaw agent group, usually wired to Telegram. Triggers on "add finance", "severino", "agente financeiro", "finance agent", "beancount agent".
+description: Add the Serverino finance agent (Beancount ledger from the finance-as-code template) as a NanoClaw agent group, usually wired to Telegram. Triggers on "add finance", "serverino", "agente financeiro", "finance agent", "beancount agent".
 ---
 
-# Add Finance Agent (Severino)
+# Add Finance Agent (Serverino)
 
 Creates an agent group from the `financas` template shipped in this skill: a persona that answers in
 Brazilian Portuguese, a `financas` skill that prepares Beancount 3 inside the container, and a paused
@@ -49,7 +49,7 @@ the ledger folder.
 If a group already carries the `financas` plugin, this updates it in place instead of creating another:
 
 ```bash
-ncl groups create --template financas --name "Severino"
+ncl groups create --template financas --name "Serverino"
 ```
 
 Note the group id from the output (or `ncl groups list`).

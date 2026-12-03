@@ -1,6 +1,6 @@
 # financas
 
-Template de agente do NanoClaw: o Severino, assistente financeiro que conversa pelo Telegram
+Template de agente do NanoClaw: o Serverino, assistente financeiro que conversa pelo Telegram
 e trabalha sobre um livro Beancount criado a partir do template `finance-as-code`.
 
 - Persona: `ai.nanoco.nanoclaw/context/instructions.md`
