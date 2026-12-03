@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "financas",
+  "version": "0.1.0",
+  "description": "Agente financeiro pessoal sobre um livro Beancount do template finance-as-code.",
+  "license": "MIT",
+  "keywords": ["finance", "beancount", "telegram"],
+  "extensions": {
+    "ai.nanoco.nanoclaw": { "agentName": "Severino" }
+  }
+}
